@@ -1,0 +1,182 @@
+[
+  {
+    "id": "wifi6-router",
+    "category": "network",
+    "kind": "product",
+    "name": {
+      "en": "Dual-Band Wi-Fi 6 Router",
+      "ar": "راوتر Wi-Fi 6 ثنائي النطاق"
+    },
+    "description": {
+      "en": "High-speed home and office router with stable dual-band coverage.",
+      "ar": "راوتر سريع للمنازل والمكاتب مع تغطية مستقرة على نطاقين."
+    },
+    "priceRange": {
+      "en": "USD 45 - 85",
+      "ar": "45 - 85 دولار"
+    },
+    "featured": true
+  },
+  {
+    "id": "mesh-repeater",
+    "category": "network",
+    "kind": "product",
+    "name": {
+      "en": "Mesh Wi-Fi Repeater",
+      "ar": "مقوي إشارة Mesh Wi-Fi"
+    },
+    "description": {
+      "en": "Extends wireless coverage to eliminate dead zones in larger spaces.",
+      "ar": "يوسع تغطية الشبكة اللاسلكية لإزالة المناطق الضعيفة في المساحات الكبيرة."
+    },
+    "priceRange": {
+      "en": "USD 20 - 55",
+      "ar": "20 - 55 دولار"
+    },
+    "featured": true
+  },
+  {
+    "id": "poe-switch",
+    "category": "network",
+    "kind": "product",
+    "name": {
+      "en": "8-Port Gigabit PoE Switch",
+      "ar": "سويتش PoE جيجابت 8 منافذ"
+    },
+    "description": {
+      "en": "Power and connect cameras or access points through one reliable switch.",
+      "ar": "تغذية وربط الكاميرات أو نقاط الوصول عبر سويتش واحد موثوق."
+    },
+    "priceRange": {
+      "en": "USD 60 - 120",
+      "ar": "60 - 120 دولار"
+    },
+    "featured": false
+  },
+  {
+    "id": "outdoor-access-point",
+    "category": "network",
+    "kind": "product",
+    "name": {
+      "en": "Outdoor Access Point",
+      "ar": "نقطة وصول خارجية"
+    },
+    "description": {
+      "en": "Weather-resistant wireless access point for yards and business facades.",
+      "ar": "نقطة وصول لاسلكية مقاومة للعوامل الجوية للساحات والواجهات."
+    },
+    "priceRange": {
+      "en": "USD 85 - 150",
+      "ar": "85 - 150 دولار"
+    },
+    "featured": false
+  },
+  {
+    "id": "cctv-kit",
+    "category": "security",
+    "kind": "product",
+    "name": {
+      "en": "4-Camera CCTV Starter Kit",
+      "ar": "باقة كاميرات مراقبة 4 قنوات"
+    },
+    "description": {
+      "en": "Complete security camera package with clear day/night recording quality.",
+      "ar": "باقة كاميرات مراقبة متكاملة مع تسجيل واضح نهاراً وليلاً."
+    },
+    "priceRange": {
+      "en": "USD 160 - 320",
+      "ar": "160 - 320 دولار"
+    },
+    "featured": true
+  },
+  {
+    "id": "nvr-package",
+    "category": "security",
+    "kind": "product",
+    "name": {
+      "en": "8-Channel NVR + Storage",
+      "ar": "جهاز NVR مع تخزين 8 قنوات"
+    },
+    "description": {
+      "en": "Network video recorder setup for homes, shops, and business facilities.",
+      "ar": "منظومة تسجيل فيديو شبكية للمنازل والمتاجر والمنشآت."
+    },
+    "priceRange": {
+      "en": "USD 180 - 400",
+      "ar": "180 - 400 دولار"
+    },
+    "featured": false
+  },
+  {
+    "id": "security-installation",
+    "category": "security",
+    "kind": "service",
+    "name": {
+      "en": "Security Installation & Maintenance",
+      "ar": "تركيب وصيانة أنظمة الحماية"
+    },
+    "description": {
+      "en": "On-site installation, configuration, and regular maintenance for surveillance systems.",
+      "ar": "تركيب وبرمجة وصيانة دورية لأنظمة المراقبة والحماية في الموقع."
+    },
+    "priceRange": {
+      "en": "From USD 70",
+      "ar": "ابتداءً من 70 دولار"
+    },
+    "featured": true
+  },
+  {
+    "id": "website-development",
+    "category": "programming",
+    "kind": "service",
+    "name": {
+      "en": "Business Website Development",
+      "ar": "تطوير مواقع للشركات والأعمال"
+    },
+    "description": {
+      "en": "Modern responsive websites with speed, SEO basics, and custom branding.",
+      "ar": "مواقع حديثة متجاوبة مع سرعة عالية وأساسيات SEO وهوية مخصصة."
+    },
+    "priceRange": {
+      "en": "From USD 250",
+      "ar": "ابتداءً من 250 دولار"
+    },
+    "featured": true
+  },
+  {
+    "id": "custom-systems",
+    "category": "programming",
+    "kind": "service",
+    "name": {
+      "en": "Custom Internal Systems",
+      "ar": "تطوير أنظمة داخلية مخصصة"
+    },
+    "description": {
+      "en": "Tailored dashboards and management systems for workflow automation.",
+      "ar": "لوحات تحكم وأنظمة إدارة مخصصة لأتمتة سير العمل."
+    },
+    "priceRange": {
+      "en": "From USD 450",
+      "ar": "ابتداءً من 450 دولار"
+    },
+    "featured": false
+  },
+  {
+    "id": "api-automation",
+    "category": "programming",
+    "kind": "service",
+    "name": {
+      "en": "API Integration & Automation",
+      "ar": "ربط API والأتمتة البرمجية"
+    },
+    "description": {
+      "en": "Integrate platforms and automate repetitive operations securely.",
+      "ar": "ربط المنصات المختلفة وأتمتة المهام المتكررة بشكل آمن."
+    },
+    "priceRange": {
+      "en": "From USD 180",
+      "ar": "ابتداءً من 180 دولار"
+    },
+    "featured": false
+  }
+]

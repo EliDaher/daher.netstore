@@ -1,0 +1,16 @@
+{
+  "brandName": "Daher.Net",
+  "location": {
+    "en": "Hama / Mahardah",
+    "ar": "حماة / محردة"
+  },
+  "hours": {
+    "en": "24 hours",
+    "ar": "24 ساعة"
+  },
+  "contact": {
+    "whatsapp": "+963947089514",
+    "call": "0947089514"
+  },
+  "logoPath": "/branding/daher-logo.png"
+}
